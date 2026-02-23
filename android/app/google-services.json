@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "617054892635",
+    "project_id": "task2-a3bb0",
+    "storage_bucket": "task2-a3bb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617054892635:android:8e552143f92772290ec57e",
+        "android_client_info": {
+          "package_name": "com.example.smarttask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjZj4mBtqoEixVpZjiOgJH3ujP6GwjddU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
